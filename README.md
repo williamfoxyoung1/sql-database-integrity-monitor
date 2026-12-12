@@ -2,7 +2,7 @@
 
 A Python-based SQL Server integrity monitor that uses SHA-256 hashing and a saved baseline to detect added, deleted, or modified records and column schema changes.
 
-![Illustrative database integrity monitoring console output](images/integrity-monitor-demo.png)
+![Illustrative database integrity monitoring console output](integrity-monitor-demo.png)
 
 *Illustrative output from a simulated monitoring session.*
 
